@@ -1,0 +1,482 @@
+[
+  {
+    "corporation_id": 98514029,
+    "name": "1st SOBR-Panzer Division",
+    "ticker": "1SOBR",
+    "closed": true
+  },
+  {
+    "corporation_id": 98805555,
+    "name": "20yrs old man bashing athanor lonely at 3am",
+    "ticker": "2D13H",
+    "closed": false
+  },
+  {
+    "corporation_id": 98624684,
+    "name": "4perture 5cience",
+    "ticker": "C4KE-",
+    "closed": false
+  },
+  {
+    "corporation_id": 98779033,
+    "name": "a free and free country",
+    "ticker": "AFAFC",
+    "closed": false
+  },
+  {
+    "corporation_id": 1550774923,
+    "name": "AMC.",
+    "ticker": "AMC.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98433350,
+    "name": "Angels of Geburah",
+    "ticker": "AOGEB",
+    "closed": false
+  },
+  {
+    "corporation_id": 98371867,
+    "name": "AOJI Colliery",
+    "ticker": ".AOJI",
+    "closed": false
+  },
+  {
+    "corporation_id": 98738983,
+    "name": "Arirang Request",
+    "ticker": "ARIR",
+    "closed": false
+  },
+  {
+    "corporation_id": 98621610,
+    "name": "Black Parrot",
+    "ticker": "DODAN",
+    "closed": false
+  },
+  {
+    "corporation_id": 98632907,
+    "name": "Blue Ball Corporation",
+    "ticker": "B.B-C",
+    "closed": true
+  },
+  {
+    "corporation_id": 98597291,
+    "name": "Bunny N Beer",
+    "ticker": "BNB3",
+    "closed": false
+  },
+  {
+    "corporation_id": 98646825,
+    "name": "Bunny N Bourbon",
+    "ticker": "BNB5",
+    "closed": false
+  },
+  {
+    "corporation_id": 98822774,
+    "name": "But why not",
+    "ticker": "Y.NOT",
+    "closed": false
+  },
+  {
+    "corporation_id": 98641311,
+    "name": "CATALYST FOR YOU",
+    "ticker": "CAT4U",
+    "closed": false
+  },
+  {
+    "corporation_id": 98723000,
+    "name": "Churu for you",
+    "ticker": "CHU4U",
+    "closed": false
+  },
+  {
+    "corporation_id": 98684419,
+    "name": "Clellinon Ore Mining Union",
+    "ticker": "CLOMU",
+    "closed": true
+  },
+  {
+    "corporation_id": 98294509,
+    "name": "CLOUD TEMPLE",
+    "ticker": "DSLA",
+    "closed": false
+  },
+  {
+    "corporation_id": 98665068,
+    "name": "Corn Soup. Industrial",
+    "ticker": "COSUI",
+    "closed": false
+  },
+  {
+    "corporation_id": 98683397,
+    "name": "Deep Space Indurstry",
+    "ticker": "DSIDS",
+    "closed": true
+  },
+  {
+    "corporation_id": 98586325,
+    "name": "Eco NewBie AquaFarm",
+    "ticker": "FVMNB",
+    "closed": false
+  },
+  {
+    "corporation_id": 98678655,
+    "name": "Engineers from Void",
+    "ticker": "ENVD",
+    "closed": false
+  },
+  {
+    "corporation_id": 98631096,
+    "name": "Enso Industry Inc.",
+    "ticker": "E I I",
+    "closed": false
+  },
+  {
+    "corporation_id": 98708987,
+    "name": "exile from stain",
+    "ticker": "EXFST",
+    "closed": false
+  },
+  {
+    "corporation_id": 98494391,
+    "name": "Fish Vending Machine",
+    "ticker": "FSHVM",
+    "closed": false
+  },
+  {
+    "corporation_id": 98631384,
+    "name": "Forward Edge of Battle Area",
+    "ticker": "FEBA.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98720877,
+    "name": "FS Holding",
+    "ticker": "FSOFF",
+    "closed": true
+  },
+  {
+    "corporation_id": 98715825,
+    "name": "FS Offline",
+    "ticker": "FS ON",
+    "closed": false
+  },
+  {
+    "corporation_id": 98671543,
+    "name": "Gardien De Lune Bleue",
+    "ticker": "GD-LB",
+    "closed": false
+  },
+  {
+    "corporation_id": 98695718,
+    "name": "GriffonSPECTRE Corporation",
+    "ticker": "AIGSP",
+    "closed": false
+  },
+  {
+    "corporation_id": 98453942,
+    "name": "Grooverse",
+    "ticker": "GROV0",
+    "closed": false
+  },
+  {
+    "corporation_id": 98514543,
+    "name": "Guardians of Parallel World",
+    "ticker": "GOPW",
+    "closed": false
+  },
+  {
+    "corporation_id": 98585301,
+    "name": "Guerrilla Gardening",
+    "ticker": ".G.G",
+    "closed": false
+  },
+  {
+    "corporation_id": 98631606,
+    "name": "Guerrilla Kindergarten",
+    "ticker": ".G.K",
+    "closed": false
+  },
+  {
+    "corporation_id": 98830825,
+    "name": "HighCOCOMI",
+    "ticker": "HCCM",
+    "closed": true
+  },
+  {
+    "corporation_id": 98616588,
+    "name": "HolyTrident",
+    "ticker": "HLYT",
+    "closed": false
+  },
+  {
+    "corporation_id": 98662890,
+    "name": "Jang IN Corporation",
+    "ticker": "J.IN",
+    "closed": false
+  },
+  {
+    "corporation_id": 98536621,
+    "name": "Kill Mail Delivery",
+    "ticker": "KMD.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98764134,
+    "name": "Kinako OwO",
+    "ticker": "FSSSA",
+    "closed": false
+  },
+  {
+    "corporation_id": 98667384,
+    "name": "KyleAndW",
+    "ticker": "KYLEW",
+    "closed": false
+  },
+  {
+    "corporation_id": 98599902,
+    "name": "Legend of the Space Heroes",
+    "ticker": "LOTSH",
+    "closed": false
+  },
+  {
+    "corporation_id": 98627905,
+    "name": "Maniac Mining SQUAD",
+    "ticker": "MMSQ",
+    "closed": false
+  },
+  {
+    "corporation_id": 98343690,
+    "name": "Mining compression Co.",
+    "ticker": "1.O",
+    "closed": false
+  },
+  {
+    "corporation_id": 98603529,
+    "name": "Moment By Moment",
+    "ticker": ".MBM.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98616206,
+    "name": "Need more dudes",
+    "ticker": "DHGU",
+    "closed": false
+  },
+  {
+    "corporation_id": 98603624,
+    "name": "NieR Autoshrimp",
+    "ticker": "NR.AS",
+    "closed": false
+  },
+  {
+    "corporation_id": 98633178,
+    "name": "Nirnaeth Arnoediad",
+    "ticker": "NIRNA",
+    "closed": false
+  },
+  {
+    "corporation_id": 98677509,
+    "name": "Nisuwa Dairy Union",
+    "ticker": "NIDU.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98760849,
+    "name": "NISUWAZ",
+    "ticker": "NSWAZ",
+    "closed": false
+  },
+  {
+    "corporation_id": 98653307,
+    "name": "No Prop",
+    "ticker": "NP..",
+    "closed": false
+  },
+  {
+    "corporation_id": 98621578,
+    "name": "NORA PRINCESS AND CRYING CAT",
+    "ticker": "NPACC",
+    "closed": false
+  },
+  {
+    "corporation_id": 98578021,
+    "name": "North Korea Armed Partisan",
+    "ticker": "NKAP",
+    "closed": false
+  },
+  {
+    "corporation_id": 98812464,
+    "name": "Northern Dominion",
+    "ticker": ".WOW.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98638021,
+    "name": "NullPointer Corporation",
+    "ticker": "NPECO",
+    "closed": true
+  },
+  {
+    "corporation_id": 98648795,
+    "name": "NullSsay",
+    "ticker": "NSSAY",
+    "closed": false
+  },
+  {
+    "corporation_id": 98825362,
+    "name": "Presidium of the Supreme Soviet",
+    "ticker": "KASSR",
+    "closed": false
+  },
+  {
+    "corporation_id": 98672349,
+    "name": "Retarded Squad",
+    "ticker": "RETA.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98388071,
+    "name": "Rubbish",
+    "ticker": "RUBBI",
+    "closed": false
+  },
+  {
+    "corporation_id": 98551612,
+    "name": "Shadow In Stars",
+    "ticker": "SANSG",
+    "closed": false
+  },
+  {
+    "corporation_id": 98800127,
+    "name": "ShadowClaws",
+    "ticker": "CLAW-",
+    "closed": false
+  },
+  {
+    "corporation_id": 98654575,
+    "name": "Shinsegae",
+    "ticker": ".SSG",
+    "closed": false
+  },
+  {
+    "corporation_id": 98798398,
+    "name": "Silentists",
+    "ticker": "SLTST",
+    "closed": false
+  },
+  {
+    "corporation_id": 98820049,
+    "name": "Slow Life In The Minmatar",
+    "ticker": "SLITM",
+    "closed": false
+  },
+  {
+    "corporation_id": 98416134,
+    "name": "Sons of Black Rise",
+    "ticker": "SOBR.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98617815,
+    "name": "Space Oddities Join Us",
+    "ticker": "S0JU",
+    "closed": false
+  },
+  {
+    "corporation_id": 98568973,
+    "name": "Strong Gay Club",
+    "ticker": "STGC.",
+    "closed": false
+  },
+  {
+    "corporation_id": 98662056,
+    "name": "Swallowed Nut",
+    "ticker": "-SN-",
+    "closed": false
+  },
+  {
+    "corporation_id": 98787565,
+    "name": "The Doctor.",
+    "ticker": "DOCT.",
+    "closed": true
+  },
+  {
+    "corporation_id": 98728366,
+    "name": "The Mad Gasser",
+    "ticker": "TMG-",
+    "closed": false
+  },
+  {
+    "corporation_id": 98777873,
+    "name": "The Sanctuary..",
+    "ticker": "UN1TA",
+    "closed": false
+  },
+  {
+    "corporation_id": 98228922,
+    "name": "The Wargear",
+    "ticker": "THEWG",
+    "closed": false
+  },
+  {
+    "corporation_id": 98631324,
+    "name": "The White Falcon Knights",
+    "ticker": "HAYAN",
+    "closed": false
+  },
+  {
+    "corporation_id": 98732137,
+    "name": "To Make Better WORLD",
+    "ticker": "TMBWO",
+    "closed": false
+  },
+  {
+    "corporation_id": 98673613,
+    "name": "Tomato Soup. Industrial",
+    "ticker": "TOMAI",
+    "closed": false
+  },
+  {
+    "corporation_id": 98621461,
+    "name": "unHolyTrident",
+    "ticker": "UHLYT",
+    "closed": false
+  },
+  {
+    "corporation_id": 98513548,
+    "name": "W.I.M Inc.",
+    "ticker": "WIM",
+    "closed": false
+  },
+  {
+    "corporation_id": 98792988,
+    "name": "We do our best",
+    "ticker": "WDBST",
+    "closed": false
+  },
+  {
+    "corporation_id": 98641545,
+    "name": "We Were WIM",
+    "ticker": "W3IM",
+    "closed": false
+  },
+  {
+    "corporation_id": 98532308,
+    "name": "What IU Doing",
+    "ticker": "IUYOU",
+    "closed": false
+  },
+  {
+    "corporation_id": 98453705,
+    "name": "Wife Is Sleeping",
+    "ticker": "SOMEK",
+    "closed": false
+  },
+  {
+    "corporation_id": 98618399,
+    "name": "Yamanus",
+    "ticker": "YMNS",
+    "closed": false
+  }
+]

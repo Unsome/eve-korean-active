@@ -1,8 +1,11 @@
 name: Update ranking & deploy
 
+# 하루 1회(UTC 18:00 = 한국시간 새벽 3시) 자동 실행 + 수동 실행 가능
 on:
   schedule:
-    - cron: "0 18 * * *"
+    # 정각을 피해 :23 분에 실행 (GitHub 혼잡 시간대 회피)
+    - cron: "23 18 * * *"   # 03:23 KST
+    - cron: "23 6 * * *"    # 15:23 KST (예비 - 새벽 실행이 스킵돼도 커버)
   workflow_dispatch:
 
 permissions:
@@ -26,6 +29,7 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # killmail 캐시 복원 (실행 속도 향상)
       - name: Restore killmail cache
         uses: actions/cache@v4
         with:

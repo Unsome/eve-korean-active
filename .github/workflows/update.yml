@@ -1,47 +1,54 @@
 name: Update ranking & deploy
 
-# 하루 1회(UTC 18:00 = 한국시간 새벽 3시) 자동 실행 + 수동 실행 가능
 on:
   schedule:
-    # 정각을 피해 :23 분에 실행 (GitHub 혼잡 시간대 회피)
     - cron: "23 18 * * *"   # 03:23 KST
-    - cron: "23 6 * * *"    # 15:23 KST (예비 - 새벽 실행이 스킵돼도 커버)
+    - cron: "23 6 * * *"    # 15:23 KST
+  push:                     # 아래 파일을 고쳐 올리면 바로 재배포
+    branches: [main]
+    paths:
+      - "site/index.html"
+      - "corps.json"
+      - "fetch_data.py"
+      - ".github/workflows/update.yml"
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write           # 수집한 데이터를 저장소에 커밋
   pages: write
   id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - run: pip install -r requirements.txt
 
-      # killmail 캐시 복원 (실행 속도 향상)
-      - name: Restore killmail cache
-        uses: actions/cache@v4
-        with:
-          path: cache
-          key: km-cache-${{ github.run_id }}
-          restore-keys: km-cache-
-
       - name: Fetch data
         run: python fetch_data.py
 
-      - name: Upload site
-        uses: actions/upload-pages-artifact@v3
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data site
+          git diff --cached --quiet && exit 0
+          git commit -m "Update data"
+          git pull --rebase
+          git push
+
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
@@ -53,4 +60,4 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

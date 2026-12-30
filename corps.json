@@ -478,5 +478,23 @@
     "name": "Yamanus",
     "ticker": "YMNS",
     "closed": false
+  },
+  {
+    "corporation_id": 98833776,
+    "name": "Rapid Life In The Amarr",
+    "ticker": "RLITA",
+    "closed": true
+  },
+  {
+    "corporation_id": 98820597,
+    "name": "Shinsegae.",
+    "ticker": "SSG..",
+    "closed": false
+  },
+  {
+    "corporation_id": 98841482,
+    "name": "Tiny Hex Works",
+    "ticker": "THWCK",
+    "closed": false
   }
 ]

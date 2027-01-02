@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:51:57+00:00",
+ "generated_at": "2027-01-02T13:54:48+00:00",
  "window_days": 7,
  "corp_count": 83,
  "failed_count": 0,
@@ -11,7 +11,7 @@
    "alliance_id": 99006941,
    "total_members": 262,
    "active_members": 57,
-   "kills_7d": 428,
+   "kills_7d": 415,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98416134/",
    "alliance": "Siege Green.",
@@ -23,8 +23,8 @@
    "ticker": "CAT4U",
    "alliance_id": 99012067,
    "total_members": 363,
-   "active_members": 48,
-   "kills_7d": 375,
+   "active_members": 47,
+   "kills_7d": 378,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98641311/",
    "alliance": "United Cats",
@@ -36,8 +36,8 @@
    "ticker": "S0JU",
    "alliance_id": null,
    "total_members": 371,
-   "active_members": 40,
-   "kills_7d": 346,
+   "active_members": 41,
+   "kills_7d": 350,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98617815/",
    "alliance": "",
@@ -49,8 +49,8 @@
    "ticker": "SOMEK",
    "alliance_id": 99004901,
    "total_members": 93,
-   "active_members": 19,
-   "kills_7d": 435,
+   "active_members": 18,
+   "kills_7d": 432,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98453705/",
    "alliance": "Snuffed Out",
@@ -63,7 +63,7 @@
    "alliance_id": 99006941,
    "total_members": 99,
    "active_members": 17,
-   "kills_7d": 246,
+   "kills_7d": 241,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98653307/",
    "alliance": "Siege Green.",
@@ -89,7 +89,7 @@
    "alliance_id": 1354830081,
    "total_members": 169,
    "active_members": 15,
-   "kills_7d": 137,
+   "kills_7d": 123,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98616588/",
    "alliance": "Goonswarm Federation",
@@ -101,8 +101,8 @@
    "ticker": "SLITM",
    "alliance_id": null,
    "total_members": 326,
-   "active_members": 14,
-   "kills_7d": 112,
+   "active_members": 15,
+   "kills_7d": 109,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98820049/",
    "alliance": "",
@@ -115,7 +115,7 @@
    "alliance_id": 99011267,
    "total_members": 322,
    "active_members": 13,
-   "kills_7d": 177,
+   "kills_7d": 176,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98738983/",
    "alliance": "Siege Green Friends",
@@ -128,7 +128,7 @@
    "alliance_id": 498125261,
    "total_members": 267,
    "active_members": 11,
-   "kills_7d": 74,
+   "kills_7d": 82,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98294509/",
    "alliance": "Test Alliance Please Ignore",
@@ -141,11 +141,24 @@
    "alliance_id": 99010412,
    "total_members": 165,
    "active_members": 9,
-   "kills_7d": 175,
+   "kills_7d": 171,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98760849/",
    "alliance": "Nisuwa Cartel",
    "rank": 11
+  },
+  {
+   "corporation_id": 98792988,
+   "name": "We do our best",
+   "ticker": "WDBST",
+   "alliance_id": 99001969,
+   "total_members": 76,
+   "active_members": 9,
+   "kills_7d": 82,
+   "closed": false,
+   "zkb_url": "https://zkillboard.com/corporation/98792988/",
+   "alliance": "SONS of BANE",
+   "rank": 12
   },
   {
    "corporation_id": 98800127,
@@ -154,23 +167,10 @@
    "alliance_id": 99012067,
    "total_members": 16,
    "active_members": 9,
-   "kills_7d": 24,
+   "kills_7d": 8,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98800127/",
    "alliance": "United Cats",
-   "rank": 12
-  },
-  {
-   "corporation_id": 98792988,
-   "name": "We do our best",
-   "ticker": "WDBST",
-   "alliance_id": 99001969,
-   "total_members": 76,
-   "active_members": 6,
-   "kills_7d": 83,
-   "closed": false,
-   "zkb_url": "https://zkillboard.com/corporation/98792988/",
-   "alliance": "SONS of BANE",
    "rank": 13
   },
   {
@@ -180,11 +180,24 @@
    "alliance_id": 99009287,
    "total_members": 147,
    "active_members": 4,
-   "kills_7d": 139,
+   "kills_7d": 137,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98494391/",
    "alliance": "Beyond the Breach",
    "rank": 14
+  },
+  {
+   "corporation_id": 98677509,
+   "name": "Nisuwa Dairy Union",
+   "ticker": "NIDU.",
+   "alliance_id": 99010412,
+   "total_members": 179,
+   "active_members": 4,
+   "kills_7d": 108,
+   "closed": false,
+   "zkb_url": "https://zkillboard.com/corporation/98677509/",
+   "alliance": "Nisuwa Cartel",
+   "rank": 15
   },
   {
    "corporation_id": 98820597,
@@ -197,7 +210,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98820597/",
    "alliance": "Siege Green.",
-   "rank": 15
+   "rank": 16
   },
   {
    "corporation_id": 98371867,
@@ -206,11 +219,11 @@
    "alliance_id": 1354830081,
    "total_members": 171,
    "active_members": 4,
-   "kills_7d": 56,
+   "kills_7d": 33,
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98371867/",
    "alliance": "Goonswarm Federation",
-   "rank": 16
+   "rank": 17
   },
   {
    "corporation_id": 98621610,
@@ -223,32 +236,19 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98621610/",
    "alliance": "Fraternity.",
-   "rank": 17
-  },
-  {
-   "corporation_id": 98677509,
-   "name": "Nisuwa Dairy Union",
-   "ticker": "NIDU.",
-   "alliance_id": 99010412,
-   "total_members": 179,
-   "active_members": 2,
-   "kills_7d": 106,
-   "closed": false,
-   "zkb_url": "https://zkillboard.com/corporation/98677509/",
-   "alliance": "Nisuwa Cartel",
    "rank": 18
   },
   {
-   "corporation_id": 98723000,
-   "name": "Churu for you",
-   "ticker": "CHU4U",
-   "alliance_id": 99012067,
-   "total_members": 20,
+   "corporation_id": 98672349,
+   "name": "Censored Squad",
+   "ticker": "RETA.",
+   "alliance_id": 99012398,
+   "total_members": 9,
    "active_members": 2,
-   "kills_7d": 15,
+   "kills_7d": 6,
    "closed": false,
-   "zkb_url": "https://zkillboard.com/corporation/98723000/",
-   "alliance": "United Cats",
+   "zkb_url": "https://zkillboard.com/corporation/98672349/",
+   "alliance": "Nourv Gate Security Commission",
    "rank": 19
   },
   {
@@ -278,16 +278,16 @@
    "rank": 21
   },
   {
-   "corporation_id": 98672349,
-   "name": "Censored Squad",
-   "ticker": "RETA.",
-   "alliance_id": 99012398,
-   "total_members": 9,
+   "corporation_id": 98723000,
+   "name": "Churu for you",
+   "ticker": "CHU4U",
+   "alliance_id": 99012067,
+   "total_members": 20,
    "active_members": 1,
-   "kills_7d": 4,
+   "kills_7d": 10,
    "closed": false,
-   "zkb_url": "https://zkillboard.com/corporation/98672349/",
-   "alliance": "Nourv Gate Security Commission",
+   "zkb_url": "https://zkillboard.com/corporation/98723000/",
+   "alliance": "United Cats",
    "rank": 22
   },
   {
@@ -304,19 +304,6 @@
    "rank": 23
   },
   {
-   "corporation_id": 98665068,
-   "name": "Corn Soup. Industrial",
-   "ticker": "COSUI",
-   "alliance_id": null,
-   "total_members": 247,
-   "active_members": 1,
-   "kills_7d": 1,
-   "closed": false,
-   "zkb_url": "https://zkillboard.com/corporation/98665068/",
-   "alliance": "",
-   "rank": 24
-  },
-  {
    "corporation_id": 98777873,
    "name": "The Sanctuary..",
    "ticker": "UN1TA",
@@ -327,7 +314,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98777873/",
    "alliance": "Nisuwa Cartel",
-   "rank": 25
+   "rank": 24
   },
   {
    "corporation_id": 98673613,
@@ -340,7 +327,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98673613/",
    "alliance": "Nisuwa Cartel",
-   "rank": 26
+   "rank": 25
   },
   {
    "corporation_id": 98514029,
@@ -353,7 +340,7 @@
    "closed": true,
    "zkb_url": "https://zkillboard.com/corporation/98514029/",
    "alliance": "",
-   "rank": 27
+   "rank": 26
   },
   {
    "corporation_id": 98805555,
@@ -366,7 +353,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98805555/",
    "alliance": "VENI VIDI VICI.",
-   "rank": 28
+   "rank": 27
   },
   {
    "corporation_id": 98624684,
@@ -379,7 +366,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98624684/",
    "alliance": "",
-   "rank": 29
+   "rank": 28
   },
   {
    "corporation_id": 98779033,
@@ -392,7 +379,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98779033/",
    "alliance": "",
-   "rank": 30
+   "rank": 29
   },
   {
    "corporation_id": 98433350,
@@ -405,7 +392,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98433350/",
    "alliance": "",
-   "rank": 31
+   "rank": 30
   },
   {
    "corporation_id": 98632907,
@@ -418,7 +405,7 @@
    "closed": true,
    "zkb_url": "https://zkillboard.com/corporation/98632907/",
    "alliance": "",
-   "rank": 32
+   "rank": 31
   },
   {
    "corporation_id": 98597291,
@@ -431,7 +418,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98597291/",
    "alliance": "",
-   "rank": 33
+   "rank": 32
   },
   {
    "corporation_id": 98646825,
@@ -444,7 +431,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98646825/",
    "alliance": "Carrot in the Hole",
-   "rank": 34
+   "rank": 33
   },
   {
    "corporation_id": 98822774,
@@ -457,7 +444,7 @@
    "closed": false,
    "zkb_url": "https://zkillboard.com/corporation/98822774/",
    "alliance": "IT IS NOT HONORABLE",
-   "rank": 35
+   "rank": 34
   },
   {
    "corporation_id": 98684419,
@@ -469,6 +456,19 @@
    "kills_7d": 0,
    "closed": true,
    "zkb_url": "https://zkillboard.com/corporation/98684419/",
+   "alliance": "",
+   "rank": 35
+  },
+  {
+   "corporation_id": 98665068,
+   "name": "Corn Soup. Industrial",
+   "ticker": "COSUI",
+   "alliance_id": null,
+   "total_members": 247,
+   "active_members": 0,
+   "kills_7d": 0,
+   "closed": false,
+   "zkb_url": "https://zkillboard.com/corporation/98665068/",
    "alliance": "",
    "rank": 36
   },
